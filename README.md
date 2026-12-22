@@ -51,6 +51,7 @@ I build technical documentation, documentation systems, frontend projects, and A
 - [Portfolio](https://www.jasonbariamis.com) - Professional proof-of-work site covering technical writing, documentation systems, frontend projects, AI work, and public writing.
 - [BookMind AI](https://bookmind-ai-reader.vercel.app/) - AI-powered book recommendation app built with OpenAI, React, and Vercel.
 - [Detox documentation site](https://wix.github.io/Detox/showcase/) - Open-source documentation platform contribution using Docusaurus, React, Sass/SCSS, GitHub workflows, and visual testing.
+- [Amazon Flow Foundations case study](https://jasonbariamis.com/work/amazon-flow) - Sanitized case study on SME collaboration, information architecture, a comprehensive style guide, and developer documentation for 30,000+ internal Amazon Store developers.
 - [Medium articles](https://medium.com/@jasonbari646) - Public writing on AI tools, technical writing, frontend projects, and practical documentation workflows.
 
 ---
