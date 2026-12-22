@@ -4,7 +4,7 @@
 
  <div align="center">
   <h1>Hi, I'm Jason</h1>
-  <p>Technical writing • Documentation systems • Frontend projects • AI tools</p>
+  <p align="center"><code>{ writes docs, builds websites }</code></p>
 </div>
 
 <div id="badges">
@@ -38,7 +38,7 @@
 I build technical documentation, documentation systems, frontend projects, and AI-powered tools
 
 **Background**
-- Senior technical writer and documentation project lead
+- Technical writer and documentation project lead
 - Experience with developer documentation, structured authoring, docs-as-code workflows, and release documentation
 - Frontend experience with React, JavaScript, Next.js, Docusaurus, Tailwind CSS, Git, and Vercel
 
